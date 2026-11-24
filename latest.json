@@ -1,8 +1,8 @@
 {
-  "version": "1.16.1",
-  "build": 195,
-  "date": "2026-11-20",
-  "notes": "Opening titles no longer linger on slow songs when slides are timed to the beat. Download it at vayessa.app/download.",
+  "version": "1.17.1",
+  "build": 197,
+  "date": "2026-11-24",
+  "notes": "Shorter opening titles with slow songs and beat sync are back, now together with Send Feedback and the export rating. Download it at vayessa.app/download.",
   "url": "https://vayessa.app/download/",
   "win": {
     "version": "1.13.2",
