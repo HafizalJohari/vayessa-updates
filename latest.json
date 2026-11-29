@@ -1,11 +1,11 @@
 {
-  "version": "1.17.1",
-  "build": 197,
-  "date": "2026-11-24",
-  "notes": "Shorter opening titles with slow songs and beat sync are back, now together with Send Feedback and the export rating. Download it at vayessa.app/download.",
+  "version": "1.18.0",
+  "build": 206,
+  "date": "2026-11-29",
+  "notes": "Expanded keyframing and curve editing: animate slide motion (with blur), shape masks, colour and filter strength, and motion layers right on the timeline, with a visual cubic-bezier curve editor. Download it at vayessa.app/download.",
   "url": "https://vayessa.app/download/",
   "win": {
-    "version": "1.13.2",
-    "notes": "Tidier video clip controls. Download it at vayessa.app/download."
+    "version": "1.18.0",
+    "notes": "Expanded keyframing and curve editing: animate slide motion (with blur), shape masks, colour and filter strength, and motion layers right on the timeline, with a visual cubic-bezier curve editor. Download it at vayessa.app/download."
   }
 }
