@@ -1,11 +1,11 @@
 {
-  "version": "1.18.0",
-  "build": 206,
-  "date": "2026-11-29",
-  "notes": "Expanded keyframing and curve editing: animate slide motion (with blur), shape masks, colour and filter strength, and motion layers right on the timeline, with a visual cubic-bezier curve editor. Download it at vayessa.app/download.",
+  "version": "1.19.0",
+  "build": 221,
+  "date": "2026-12-01",
+  "notes": "Multi-track NLE Timeline overhaul with direct slide & transition editing, universal slide splitting, per-slide Silhouette & Subject controls, and dedicated Free-tier song and voice-over controls in Slides view. Download it at vayessa.app/download.",
   "url": "https://vayessa.app/download/",
   "win": {
-    "version": "1.18.0",
-    "notes": "Expanded keyframing and curve editing: animate slide motion (with blur), shape masks, colour and filter strength, and motion layers right on the timeline, with a visual cubic-bezier curve editor. Download it at vayessa.app/download."
+    "version": "1.19.0",
+    "notes": "Multi-track NLE Timeline overhaul with direct slide & transition editing, universal slide splitting, per-slide Silhouette & Subject controls, and dedicated Free-tier song and voice-over controls in Slides view. Download it at vayessa.app/download."
   }
 }
