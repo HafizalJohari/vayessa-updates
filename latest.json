@@ -1,11 +1,11 @@
 {
-  "version": "1.19.0",
-  "build": 221,
-  "date": "2026-12-01",
-  "notes": "Multi-track NLE Timeline overhaul with direct slide & transition editing, universal slide splitting, per-slide Silhouette & Subject controls, and dedicated Free-tier song and voice-over controls in Slides view. Download it at vayessa.app/download.",
+  "version": "1.19.1",
+  "build": 224,
+  "date": "2026-12-08",
+  "notes": "Exports with video clips on Windows no longer get stuck on \"Starting…\". Download it at vayessa.app/download.",
   "url": "https://vayessa.app/download/",
   "win": {
-    "version": "1.19.0",
-    "notes": "Multi-track NLE Timeline overhaul with direct slide & transition editing, universal slide splitting, per-slide Silhouette & Subject controls, and dedicated Free-tier song and voice-over controls in Slides view. Download it at vayessa.app/download."
+    "version": "1.19.1",
+    "notes": "Exports with video clips on Windows no longer get stuck on \"Starting…\". Download it at vayessa.app/download."
   }
 }
