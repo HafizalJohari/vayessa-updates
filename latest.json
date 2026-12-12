@@ -1,11 +1,11 @@
 {
-  "version": "1.19.1",
-  "build": 224,
-  "date": "2026-12-08",
-  "notes": "Exports with video clips on Windows no longer get stuck on \"Starting…\". Download it at vayessa.app/download.",
+  "version": "1.21.0",
+  "build": 235,
+  "date": "2026-12-12",
+  "notes": "Sounds and music: built-in sound effects, the VAYESSA Library with packs that download only when you use them, and AI sound effects and music. Big imports of hundreds of photos no longer freeze the app, and updates are now checked against VAYESSA's own signature. Download it at vayessa.app/download.",
   "url": "https://vayessa.app/download/",
   "win": {
-    "version": "1.19.1",
-    "notes": "Exports with video clips on Windows no longer get stuck on \"Starting…\". Download it at vayessa.app/download."
+    "version": "1.21.0",
+    "notes": "Sounds and music: built-in sound effects, the VAYESSA Library with packs that download only when you use them, and AI sound effects and music. Big imports of hundreds of photos no longer freeze the app, and updates are now checked against VAYESSA's own signature. Download it at vayessa.app/download."
   }
 }
