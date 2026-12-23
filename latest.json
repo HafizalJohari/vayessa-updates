@@ -1,11 +1,11 @@
 {
-  "version": "1.22.0",
-  "build": 242,
+  "version": "1.22.1",
+  "build": 247,
   "date": "2026-12-23",
-  "notes": "Christmas: a new Christmas theme and two greeting designs for your holiday videos. Download it at vayessa.app/download.",
+  "notes": "Larger, easier to read names and year in the Christmas greetings, and a fix for AI assistants. Download it at vayessa.app/download.",
   "url": "https://vayessa.app/download/",
   "win": {
-    "version": "1.22.0",
-    "notes": "Christmas: a new Christmas theme and two greeting designs for your holiday videos. Download it at vayessa.app/download."
+    "version": "1.22.1",
+    "notes": "Larger, easier to read names and year in the Christmas greetings, and a fix for AI assistants. Download it at vayessa.app/download."
   }
 }
