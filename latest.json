@@ -1,11 +1,11 @@
 {
-  "version": "1.21.0",
-  "build": 235,
-  "date": "2026-12-12",
-  "notes": "Sounds and music: built-in sound effects, the VAYESSA Library with packs that download only when you use them, and AI sound effects and music. Big imports of hundreds of photos no longer freeze the app, and updates are now checked against VAYESSA's own signature. Download it at vayessa.app/download.",
+  "version": "1.22.0",
+  "build": 242,
+  "date": "2026-12-23",
+  "notes": "Christmas: a new Christmas theme and two greeting designs for your holiday videos. Download it at vayessa.app/download.",
   "url": "https://vayessa.app/download/",
   "win": {
-    "version": "1.21.0",
-    "notes": "Sounds and music: built-in sound effects, the VAYESSA Library with packs that download only when you use them, and AI sound effects and music. Big imports of hundreds of photos no longer freeze the app, and updates are now checked against VAYESSA's own signature. Download it at vayessa.app/download."
+    "version": "1.22.0",
+    "notes": "Christmas: a new Christmas theme and two greeting designs for your holiday videos. Download it at vayessa.app/download."
   }
 }
